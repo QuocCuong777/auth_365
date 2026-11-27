@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "prd-1",
+      "name": "MacBook Pro 14\" M4 Pro",
+      "category": "Laptop",
+      "price": 49990000,
+      "stock": 12,
+      "description": "Chip Apple M4 Pro 12-core, 24GB RAM, 512GB SSD, màn hình Liquid Retina XDR.",
+      "updatedAt": "2026-11-20T08:30:00.000Z"
+    },
+    {
+      "id": "prd-2",
+      "name": "Bàn phím cơ Keychron Q1 Pro",
+      "category": "Phụ kiện",
+      "price": 4590000,
+      "stock": 25,
+      "description": "Khung nhôm CNC nguyên khối, kết nối Bluetooth 5.1 & Type-C, hỗ trợ QMK/VIA.",
+      "updatedAt": "2026-11-21T10:15:00.000Z"
+    },
+    {
+      "id": "prd-3",
+      "name": "Màn hình Dell UltraSharp U2723QE 4K",
+      "category": "Màn hình",
+      "price": 14890000,
+      "stock": 8,
+      "description": "27 inch 4K IPS Black, 98% DCI-P3, tích hợp Hub USB-C sạc 90W.",
+      "updatedAt": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "id": "prd-4",
+      "name": "Chuột Logitech MX Master 3S",
+      "category": "Phụ kiện",
+      "price": 2390000,
+      "stock": 40,
+      "description": "Cảm biến 8000 DPI, nút bấm êm ái Quiet Clicks, cuộn từ tính MagSpeed.",
+      "updatedAt": "2026-11-23T09:45:00.000Z"
+    },
+    {
+      "id": "prd-5",
+      "name": "Tai nghe Sony WH-1000XM5",
+      "category": "Âm thanh",
+      "price": 7490000,
+      "stock": 15,
+      "description": "Chống ồn chủ động hàng đầu, thời lượng pin 30 giờ, hỗ trợ LDAC.",
+      "updatedAt": "2026-11-24T11:20:00.000Z"
+    },
+    {
+      "id": "prd-6",
+      "name": "iPad Air M2 11 inch Wi-Fi 128GB",
+      "category": "Tablet",
+      "price": 16490000,
+      "stock": 18,
+      "description": "Chip Apple M2 mạnh mẽ, hỗ trợ Apple Pencil Pro và Magic Keyboard.",
+      "updatedAt": "2026-11-25T16:10:00.000Z"
+    }
+  ]
+}
